@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bari Theke</title>
+    <meta name="description" content="Homemade Bengali sweets and snacks prepared with care.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap"
+            rel="stylesheet">
+    </noscript>
+
+    <!-- FontAwesome for Icons -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style"
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Logo Section -->
+    <header class="logo-header">
+        <div class="container text-center">
+            <img src="images/logo-new-square.png" alt="Bari Theke Logo" class="brand-logo scroll-reveal pop-up"
+                fetchpriority="high">
+            <p class="new-tagline">"For every bengali who misses home"</p>
+            <div class="header-buttons">
+                <a href="#products" class="btn-primary">Explore Products</a>
+                <a href="#reviews" class="btn-primary">What Customers Say</a>
+                <a href="#our-standard" class="btn-primary">Why Bari theke</a>
+                <a href="#delivery-details" class="btn-primary">Delivery Details</a>
+                <a href="#how-to-order" class="btn-primary">How to Order</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Our Story Section -->
+    <section class="section our-story">
+        <div class="container">
+            <div class="story-card">
+                <h2 class="section-title">Our Story</h2>
+                <div class="story-content">
+                    <p>There are evenings when you suddenly miss home.</p>
+                    <p>Not just the place — but the familiar flavours, the warmth of the kitchen, the comfort of
+                        something
+                        made with care.</p>
+                    <p>Bari Theke was created for everyone living away from home — for those who long for not just the
+                        essence of Bengal, but a feeling.</p>
+                    <p>We prepare in small batches the way it is made at home — with time, patience, and no shortcuts.
+                    </p>
+                    <p>Because food from home should feel like home.</p>
+                </div>
+            </div>
+            <div class="back-to-top-wrapper">
+                <a href="#" class="back-to-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Make Section -->
+    <section class="section what-we-make bg-cream">
+        <div class="container text-center">
+            <h2 class="section-title">What We Make</h2>
+            <ul class="feature-lines">
+                <li>Traditional Bengali sweets</li>
+                <li>Everyday snacks</li>
+                <li>Festive boxes</li>
+            </ul>
+            <p class="seasonal-note">Our offerings change with seasons and festivals — just like we do at home.</p>
+            <div class="back-to-top-wrapper">
+                <a href="#" class="back-to-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Standard Section -->
+    <section id="our-standard" class="section our-standard">
+        <div class="container">
+            <div class="story-card">
+                <h2 class="section-title">Why Bari theke</h2>
+
+                <ul class="simple-delivery-list scroll-reveal reveal-from-bottom">
+                    <li>Freshly prepared after getting each order</li>
+                    <li>Handmade in small batches</li>
+                    <li>Made using simple, quality ingredients</li>
+                    <li>No shortcuts.</li>
+                </ul>
+
+                <p class="standard-conclusion scroll-reveal reveal-from-bottom" style="transition-delay: 200ms;">The way
+                    it is made at home.</p>
+            </div>
+            <div class="back-to-top-wrapper">
+                <a href="#" class="back-to-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Section -->
+    <section id="products" class="section products bg-cream">
+        <div class="container">
+            <h2 class="section-title">Product Details</h2>
+
+            <div class="product-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card scroll-reveal">
+                    <div class="product-gallery">
+                        <img src="images/naru-new-1.jpg" alt="Classic Narkel Naru" class="main-image"
+                            id="main-image-naru" fetchpriority="high">
+                        <div class="thumbnail-row">
+                            <img src="images/naru-new-1.jpg" alt="Thumbnail 1" class="thumbnail active"
+                                onclick="changeImage('images/naru-new-1.jpg', this)" loading="lazy">
+                            <img src="images/naru-new-2.jpg" alt="Thumbnail 2" class="thumbnail"
+                                onclick="changeImage('images/naru-new-2.jpg', this)" loading="lazy">
+                            <img src="images/naru-new-3.jpg" alt="Thumbnail 3" class="thumbnail"
+                                onclick="changeImage('images/naru-new-3.jpg', this)" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Classic Narkel Naru</h3>
+                        <p class="product-price">Price: ₹399</p>
+                        <ul class="product-details-list">
+                            <li><strong>Pack size:</strong> 250 g (~10–12 narus)</li>
+                            <li><strong>Ingredients:</strong> Fresh coconut, sugar, milk powder, cardamom</li>
+                            <li><strong>Shelf life:</strong> Up to 14 days</li>
+                        </ul>
+                        <button class="btn-order" onclick="addToCart('Classic Narkel Naru', 399, '250 g')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card scroll-reveal" style="transition-delay: 100ms;">
+                    <div class="product-gallery">
+                        <img src="images/gurer-naru-1.jpg" alt="Gurer Narkel Naru" class="main-image" loading="lazy">
+                        <div class="thumbnail-row">
+                            <img src="images/gurer-naru-1.jpg" alt="Thumbnail 1" class="thumbnail active"
+                                onclick="changeImage('images/gurer-naru-1.jpg', this)" loading="lazy">
+                            <img src="images/gurer-naru-2.jpg" alt="Thumbnail 2" class="thumbnail"
+                                onclick="changeImage('images/gurer-naru-2.jpg', this)" loading="lazy">
+                            <img src="images/gurer-naru-3.jpg" alt="Thumbnail 3" class="thumbnail"
+                                onclick="changeImage('images/gurer-naru-3.jpg', this)" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Gurer Narkel Naru</h3>
+                        <p class="product-price">Price: ₹399</p>
+                        <ul class="product-details-list">
+                            <li><strong>Pack size:</strong> 250 g (~10–12 narus)</li>
+                            <li><strong>Ingredients:</strong> Fresh coconut, jaggery, milk powder, cardamom</li>
+                            <li><strong>Shelf life:</strong> Up to 14 days</li>
+                        </ul>
+                        <button class="btn-order" onclick="addToCart('Gurer Narkel Naru', 399, '250 g')">Add to
+                            Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card festive scroll-reveal" style="transition-delay: 200ms;">
+                    <div class="product-gallery">
+                        <img src="images/Pithe.PNG" alt="Pithe Assortment" class="main-image main-image-festive"
+                            loading="lazy">
+                        <div class="thumbnail-row">
+                            <img src="images/Pithe.PNG" alt="Thumbnail 1" class="thumbnail active"
+                                onclick="changeImage('images/Pithe.PNG', this)" loading="lazy">
+                            <img src="images/festive-box-alt1.jpg" alt="Thumbnail 2" class="thumbnail"
+                                onclick="changeImage('images/festive-box-alt1.jpg', this)" loading="lazy">
+                            <img src="images/festive-box-alt2.jpg" alt="Thumbnail 3" class="thumbnail"
+                                onclick="changeImage('images/festive-box-alt2.jpg', this)" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="badge">Special</div>
+                        <h3 class="product-name">Festive Box</h3>
+                        <p class="product-price">Price: ₹599 per box</p>
+                        <p class="inside-box-title">Inside the box:</p>
+                        <ul class="product-details-list">
+                            <li>Patisapta (4 pcs)</li>
+                            <li>Vapa Pithe (4 pcs)</li>
+                            <li>Dudh Puli (4 pcs)</li>
+                            <li>A small surprise</li>
+                        </ul>
+                        <button class="btn-order btn-disabled" disabled>Not Available</button>
+                    </div>
+                </div>
+            </div>
+            <div class="back-to-top-wrapper">
+                <a href="#" class="back-to-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="section reviews">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="review-grid">
+                <!-- Naru Review 1 -->
+                <div class="review-card" style="page-break-inside: avoid;">
+                    <p class="review-text">"The narkel naru is really tasty... Thank you"</p>
+                    <p class="review-author">- Ankita Sarkar</p>
+                </div>
+                <!-- Pithe Review 1 -->
+                <div class="review-card" style="page-break-inside: avoid;">
+                    <p class="review-text">"Pithe was very good. I cannot explain how amazing it was. It tastes like
+                        home. Like how Ma makes it... Thank you so much. Appreciate it"</p>
+                    <p class="review-author">- Sudeshna Mukherjee</p>
+                </div>
+                <!-- Naru Review 2 -->
+                <div class="review-card" style="page-break-inside: avoid;">
+                    <p class="review-text">"Your naru s are a hit at my home. My kid said this is the best thing she
+                        ever had 😁😁 and my husband finished 1 whole box in 1 sitting.."</p>
+                    <p class="review-author">- Ananya Kes</p>
+                </div>
+                <!-- Pithe Review 2 -->
+                <div class="review-card" style="page-break-inside: avoid;">
+                    <p class="review-text">"The pithe was absolutely delicious! So were the dudh puli and patishapta. It
+                        truly brought back all the amazing memories of childhood and home back in Kolkata."</p>
+                    <p class="review-author">- Souptik Chatterjee</p>
+                </div>
+                <!-- Naru Review 3 -->
+                <div class="review-card" style="page-break-inside: avoid;">
+                    <p class="review-text">"Hi I have taken the delivered package. I couldn't stop myself from tasting
+                        the narus..they are just awesome..loved them so much."</p>
+                    <p class="review-author">- Urmita Majumdar</p>
+                </div>
+                <!-- Pithe Review 3 -->
+                <div class="review-card" style="page-break-inside: avoid;">
+                    <p class="review-text">"Hi , the pithe was superb. From the material to the taste every element came
+                        perfectly together. It felt like home just as the name. The packaging was really nice"</p>
+                    <p class="review-author">- Dipayan Ghoshal</p>
+                </div>
+                <!-- Naru Review 4 -->
+                <div class="review-card" style="page-break-inside: avoid;">
+                    <p class="review-text">"Thank you... It was awesome and yes it did bought back the kolkata in
+                        bengaluru.... also the narkel er nadu did topped the game.."</p>
+                    <p class="review-author">- Sweta Banerjee</p>
+                </div>
+                <!-- Pithe Review 4 -->
+                <div class="review-card" style="page-break-inside: avoid;">
+                    <p class="review-text">"Dudh pithe and vapa pithe is exactly like how we make and eat at our home in
+                        Bengal. Absolutely loved the pithe box with 10/10 quality."</p>
+                    <p class="review-author">- Sumit Mukherjee</p>
+                </div>
+            </div>
+
+            <p
+                style="text-align: center; font-size: 0.95rem; color: var(--color-brown); margin-top: 2rem; font-style: italic;">
+                These reviews are exactly as received via our WhatsApp or social media. <br>
+                For more authenticity and updates, <a href="https://instagram.com/bari_theke.official" target="_blank"
+                    style="color: var(--color-brown-dark); text-decoration: none; font-weight: 600; font-style: normal; display: inline-block; margin-top: 0.5rem;">
+                    Click here <i class="fa-brands fa-instagram"></i> @bari_theke.official
+                </a>
+            </p>
+            <div class="back-to-top-wrapper">
+                <a href="#" class="back-to-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Details Section -->
+    <section id="delivery-details" class="section delivery-details">
+        <div class="container">
+            <div class="story-card">
+                <h2 class="section-title">Delivery Details</h2>
+                <ul class="simple-delivery-list">
+                    <li>Delivery across Bangalore.</li>
+                    <li>Delivery only on weekends.</li>
+                    <li>No same day delivery.</li>
+                    <li>Free delivery within 10km of Marathahalli.</li>
+                    <li>Advance payment.</li>
+                    <li>No customization.</li>
+                </ul>
+                <p style="text-align: center; font-size: 1.1rem; color: var(--color-brown); margin-top: 1.5rem;">
+                    <em>*Note: Delivery charges calculated as per distance beyond 10km.</em>
+                </p>
+            </div>
+            <div class="back-to-top-wrapper">
+                <a href="#" class="back-to-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Order Section -->
+    <section id="how-to-order" class="section how-to-order bg-cream">
+        <div class="container">
+            <h2 class="section-title">How to Order</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-line"></div>
+                    <div class="step-content">
+                        <div class="step-number">01</div>
+                        <p>Add to cart</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-line"></div>
+                    <div class="step-content">
+                        <div class="step-number">02</div>
+                        <p>Confirm on WhatsApp/Instagram</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-line"></div>
+                    <div class="step-content">
+                        <div class="step-number">03</div>
+                        <p>make the payment and share address</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-line"></div>
+                    <div class="step-content">
+                        <div class="step-number">04</div>
+                        <p>Freshly prepared and delivered</p>
+                    </div>
+                </div>
+            </div>
+            <div class="back-to-top-wrapper">
+                <a href="#" class="back-to-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect With Us & Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <h2 class="section-title footer-title">Connect With Us</h2>
+            <div class="contact-links">
+                <a href="https://wa.me/916360492584" class="contact-link" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp: 6360492584
+                </a>
+                <a href="https://instagram.com/bari_theke.official" class="contact-link" target="_blank">
+                    <i class="fa-brands fa-instagram"></i> Instagram: @bari_theke.official
+                </a>
+                <a href="mailto:baritheke.official@gmail.com" class="contact-link">
+                    <i class="fa-regular fa-envelope"></i> Email: baritheke.official@gmail.com
+                </a>
+            </div>
+
+            <div class="footer-signoff">
+                <p>From our home,</p>
+                <p>to yours.</p>
+            </div>
+            <p class="copyright">&copy; 2026 Bari Theke. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart UI -->
+    <div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart (<span class="cart-counter">0</span>)</h3>
+            <button class="close-btn" onclick="closeCart()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items injected by JS -->
+        </div>
+        <div class="cart-empty-message" id="cart-empty-message">
+            <p>Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">₹0</span>
+            </div>
+
+            <div class="delivery-area-input-wrapper" style="position: relative;">
+                <label for="delivery-area">Delivery Area (max 20 chars)*</label>
+                <input type="text" id="delivery-area" maxlength="20" placeholder="e.g. HSR Layout"
+                    oninput="validateCheckoutBtn(); filterAreas()" autocomplete="off">
+                <ul id="autocomplete-list" class="autocomplete-list"></ul>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--color-brown); margin-bottom: 1rem; text-align: center;">
+                <em>*Note: Delivery on weekends, advanced payment only.</em>
+            </p>
+            <button class="btn-order btn-checkout" id="cart-checkout-btn" onclick="checkout()" disabled>Order Now via
+                WhatsApp</button>
+            <button class="btn-order btn-checkout" id="cart-ig-btn" onclick="checkoutInstagram()" disabled
+                style="margin-top: 0.5rem;">Order Now via Instagram</button>
+        </div>
+    </div>
+
+    <!-- Floating Cart Button -->
+    <button class="floating-cart-btn" onclick="openCart()">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-counter badge">0</span>
+    </button>
+
+
+
+    <!-- Interactive Scripts -->
+    <script>        function changeImage(src, element) {
+            let gallery = element.closest('.product-gallery');
+            let mainImage = gallery.querySelector('.main-image');
+            mainImage.src = src;
+            let thumbnails = element.parentElement.querySelectorAll('.thumbnail');
+            thumbnails.forEach(t => t.classList.remove('active'));
+            element.classList.add('active');
+        }
+
+        // Scroll Reveal Animation with Direction Awareness
+        document.addEventListener("DOMContentLoaded", function () {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            let lastScrollY = window.scrollY;
+
+            // Update scroll direction continuously
+            window.addEventListener('scroll', () => {
+                lastScrollY = window.scrollY;
+            }, { passive: true });
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    // Check if scrolling down or up relative to the element
+                    const isScrollingDown = entry.boundingClientRect.y > 0;
+
+                    if (entry.isIntersecting) {
+                        // Reset classes
+                        entry.target.classList.remove('reveal-from-top', 'reveal-from-bottom');
+
+                        // Apply direction-specific initial state RIGHT BEFORE making visible
+                        if (isScrollingDown) {
+                            entry.target.classList.add('reveal-from-bottom');
+                        } else {
+                            entry.target.classList.add('reveal-from-top');
+                        }
+
+                        // Force browser reflow to ensure initial state is applied before animating to visible
+                        void entry.target.offsetWidth;
+
+                        entry.target.classList.add('visible');
+                    } else {
+                        // Remove visibility to reset the animation for next time
+                        entry.target.classList.remove('visible');
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.scroll-reveal');
+            revealElements.forEach((el) => {
+                observer.observe(el);
+            });
+
+            // Auto-Scroll and Drag for Review Grid
+            const slider = document.querySelector('.review-grid');
+            let isDown = false;
+            let startX;
+            let scrollLeft;
+            let isHovered = false;
+            let scrollSpeed = 0.04; // Pixels per millisecond (approx 0.6 per frame at 60fps)
+            let direction = 1; // 1 for right, -1 for left
+            let rawScroll = 0; // Fractional accumulation to avoid lag
+            let lastTime = 0;
+
+            if (slider) {
+                // Highly performant animation loop using Delta Time
+                const autoScroll = (currentTime) => {
+                    if (!lastTime) lastTime = currentTime;
+                    const dt = currentTime - lastTime;
+
+                    // Only auto-scroll if user is not interacting
+                    if (!isDown && !isHovered) {
+                        rawScroll += scrollSpeed * direction * dt;
+
+                        if (Math.abs(rawScroll) >= 1) {
+                            const intScroll = Math.trunc(rawScroll);
+                            slider.scrollLeft += intScroll;
+                            rawScroll -= intScroll; // carry over remainder
+                        }
+
+                        // Reverse direction if we hit the ends (ping-pong effect)
+                        // Add a 2px buffer to prevent getting permanently stuck on sub-pixel edges
+                        if (slider.scrollLeft >= slider.scrollWidth - slider.clientWidth - 2) {
+                            direction = -1;
+                        } else if (slider.scrollLeft <= 0) {
+                            direction = 1;
+                        }
+                    } else {
+                        rawScroll = 0; // Reset fraction when grabbed
+                    }
+
+                    lastTime = currentTime;
+                    requestAnimationFrame(autoScroll);
+                };
+
+                requestAnimationFrame(autoScroll);
+
+                // Pause on hover or touch
+                slider.addEventListener('mouseenter', () => isHovered = true);
+                slider.addEventListener('touchstart', () => isHovered = true, { passive: true });
+                slider.addEventListener('touchend', () => isHovered = false, { passive: true });
+
+                slider.addEventListener('mousedown', (e) => {
+                    isDown = true;
+                    slider.style.cursor = 'grabbing';
+                    startX = e.pageX - slider.offsetLeft;
+                    scrollLeft = slider.scrollLeft;
+                });
+
+                slider.addEventListener('mouseleave', () => {
+                    isHovered = false;
+                    isDown = false;
+                    slider.style.cursor = 'grab';
+                });
+
+                slider.addEventListener('mouseup', () => {
+                    isDown = false;
+                    slider.style.cursor = 'grab';
+                });
+
+                slider.addEventListener('mousemove', (e) => {
+                    if (!isDown) return;
+                    e.preventDefault();
+                    const x = e.pageX - slider.offsetLeft;
+                    const walk = (x - startX) * 2; // Scroll-fast multiplier
+                    slider.scrollLeft = scrollLeft - walk;
+                });
+
+                // Set default cursor
+                slider.style.cursor = 'grab';
+            }
+        });
+    </script>
+    <script defer src="cart.js"></script>
+</body>
+
+</html>
